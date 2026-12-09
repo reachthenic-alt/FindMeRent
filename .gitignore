@@ -1,0 +1,5 @@
+
+# Flutter generated desktop plugin files
+mobile/linux/flutter/generated_plugins.cmake
+mobile/macos/Flutter/GeneratedPluginRegistrant.swift
+mobile/windows/flutter/generated_plugins.cmake
